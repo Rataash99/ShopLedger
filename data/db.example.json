@@ -1,0 +1,59 @@
+{
+  "nextOrderId": 1001,
+  "nextSettlementId": 501,
+  "products": [
+    {
+      "id": 1,
+      "sku": "DEMO-001",
+      "name": "Sample Rice 5kg",
+      "category": "Staples & Grains",
+      "unit": "bag",
+      "hsn": "1006",
+      "price": 640,
+      "stock": 18,
+      "reserved": 2,
+      "reorderLevel": 5
+    },
+    {
+      "id": 2,
+      "sku": "DEMO-002",
+      "name": "Sample Ghee 500ml",
+      "category": "Dairy & Ghee",
+      "unit": "jar",
+      "hsn": "0405",
+      "price": 450,
+      "stock": 5,
+      "reserved": 0,
+      "reorderLevel": 2
+    },
+    {
+      "id": 3,
+      "sku": "DEMO-003",
+      "name": "Sample Tea 250g",
+      "category": "Beverages & Packaged",
+      "unit": "pkt",
+      "hsn": "0902",
+      "price": 140,
+      "stock": 12,
+      "reserved": 0,
+      "reorderLevel": 3
+    }
+  ],
+  "customers": [
+    {
+      "id": 1,
+      "name": "Demo Customer",
+      "phone": "0000000000",
+      "type": "Retail",
+      "gstin": "",
+      "creditLimit": 5000,
+      "openingBalance": 0,
+      "totalBilled": 0,
+      "totalSettled": 0,
+      "balance": 0
+    }
+  ],
+  "orders": [],
+  "settlements": [],
+  "auditLog": []
+}
