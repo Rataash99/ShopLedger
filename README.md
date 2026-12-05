@@ -36,4 +36,4 @@ Run the built-in tests with `npm test` (or `node --test`). No additional test de
 
 ## Live demo
 
-[Open ShopLedger POS](https://shopledger-demo.vercel.app/) for the working demo. It uses synthetic sample data; orders and settlements are temporary and may reset when its serverless instance changes. The [GitHub Pages URL](https://rataash99.github.io/ShopLedger/) redirects to this app. The [screenshot gallery](docs/screenshots.md) remains available separately.
+[Open ShopLedger POS](https://shopledger-demo.vercel.app/) for the working demo. The public Vercel deployment is seeded from the original business database, including customer contact details, GSTINs, balances, orders, and settlements; anyone with the link can view those records. The GitHub repository itself contains only synthetic sample data and excludes `data/db.json`. Vercel stores changes temporarily, so records may reset to the deployed snapshot when an instance changes. The [GitHub Pages URL](https://rataash99.github.io/ShopLedger/) redirects to this app. The [screenshot gallery](docs/screenshots.md) remains available separately.
