@@ -34,6 +34,6 @@ Run the built-in tests with `npm test` (or `node --test`). No additional test de
 
 ![ShopLedger architecture diagram](docs/architecture.svg)
 
-See the [screenshot gallery](docs/screenshots.md) and [GitHub Pages project site](https://rataash99.github.io/ShopLedger/) for the rendered images and documentation.
+## Live demo
 
-GitHub Pages documents the interface and links to the source. It does not host the Express API or run the POS backend; run the app locally to place orders.
+[Open ShopLedger POS](https://shopledger-demo.vercel.app/) for the working demo. It uses synthetic sample data; orders and settlements are temporary and may reset when its serverless instance changes. The [GitHub Pages URL](https://rataash99.github.io/ShopLedger/) redirects to this app. The [screenshot gallery](docs/screenshots.md) remains available separately.
