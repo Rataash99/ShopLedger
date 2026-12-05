@@ -20,10 +20,20 @@ Shop identity fields can be set with `SHOP_NAME`, `SHOP_TAGLINE`, `SHOP_ADDRESS`
 
 Run the built-in tests with `npm test` (or `node --test`). No additional test dependencies are needed.
 
-## Screenshots and architecture
+## Screenshots
 
-- [Application screenshots](docs/screenshots.md)
-- [Architecture diagram](docs/architecture.svg)
-- [ShopLedger project page](https://rataash99.github.io/ShopLedger/)
+### Point of sale
+
+![ShopLedger demo POS showing the product catalog, HSN slabs, and checkout controls](docs/screenshots/pos-catalog.jpg)
+
+### Inventory and GST audit
+
+![ShopLedger demo inventory with HSN slabs, reserved units, and sellable stock](docs/screenshots/inventory-audit.jpg)
+
+## Architecture
+
+![ShopLedger architecture diagram](docs/architecture.svg)
+
+See the [screenshot gallery](docs/screenshots.md) and [GitHub Pages project site](https://rataash99.github.io/ShopLedger/) for the rendered images and documentation.
 
 GitHub Pages documents the interface and links to the source. It does not host the Express API or run the POS backend; run the app locally to place orders.

@@ -8,7 +8,15 @@ A demo point-of-sale, inventory, GST invoicing, and Khata ledger application bui
 
 ## Screenshots
 
-See the [application screenshot gallery](screenshots.md) for the POS catalog and inventory audit.
+### Point of sale
+
+![ShopLedger demo POS showing the product catalog, HSN slabs, and checkout controls](screenshots/pos-catalog.jpg)
+
+### Inventory and GST audit
+
+![ShopLedger demo inventory with HSN slabs, reserved units, and sellable stock](screenshots/inventory-audit.jpg)
+
+See the [application screenshot gallery](screenshots.md) for both screenshots at full size.
 
 ## Run the application
 
